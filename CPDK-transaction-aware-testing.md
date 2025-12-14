@@ -1,4 +1,4 @@
-I have amended the `Yocto-Ci` tests so that you can choose which tests provide transaction count along.
+I have amended the `Yocto-Ci` tests so that despite the tests running it coollects tracer statistics from each tests.
 
 ```
 cat ~/.ssh/id_ed25519.pub | ssh user@10.0.2.2 \
