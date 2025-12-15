@@ -42,18 +42,19 @@ cd /home/root/cxl-validation-suite && ./skipList-test
 
 ### What to look for to count the transactions
 
-* ⚠️ For `CXL.MEM` grep for `>>>` and filter by `M2S_REQ` in the tracker 
+* for `CXL.MEM` grep for `>>>` and filter by `M2S_REQ` in the tracker 
 ```
-~cxl_tl_rc.txt~
+cxl_tl_rc.txt
 ```
-* For `CXL.IO` for `RC`, grep for `Consumed by local D0_F0` in the tracker 
+* for `CXL.IO` for `RC`, grep for `Consumed by local D0_F0` in the tracker 
 ```
 tracker_tl_rc.txt
 ```
-* For `CXL.IO` for `EP`, grep for `==>` in the tracker 
+* for `CXL.IO` for `EP`, grep for `==>` in the tracker 
 ```
 tracker_tl_ep0.txt
 ```
+⚠️ I doesn't seem to have produced `cxl_tl_rc.txt`
 
 All the trackers I have produced so far are these:
 ```
