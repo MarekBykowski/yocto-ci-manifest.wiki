@@ -6,10 +6,16 @@ cat ~/.ssh/id_ed25519.pub | ssh user@10.0.2.2 \
 ```
 
 * For `CXL.MEM` grep for `>>>` and filter by `M2S_REQ` in the tracker 
-```cxl_tl_rc.txt```
+```
+cxl_tl_rc.txt
+```
 * For `CXL.IO` for `RC`, grep for `Consumed by local D0_F0` in the tracker 
-```tracker_tl_rc.txt```
+```
+tracker_tl_rc.txt
+```
 * For `CXL.IO` for `EP`, grep for `==>` in the tracker 
-```tracker_tl_ep.txt```
+```
+tracker_tl_ep.txt
+```
 
 
