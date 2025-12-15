@@ -18,6 +18,9 @@ cd /home/root/cxl-validation-suite && cpdkMalloc-test-api-fill
 ```
 cd /home/root/cxl-validation-suite && ./cpdkMalloc-test-stress
 ```
+```
+./cpdk_HelloContinent
+```
 
 
 
