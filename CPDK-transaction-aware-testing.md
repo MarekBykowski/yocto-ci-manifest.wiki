@@ -55,6 +55,23 @@ tracker_tl_rc.txt
 tracker_tl_ep0.txt
 ```
 
+### How it going to look like?
+
+16:47:07.757 INFO: Ran 3 tests in 121.619s
+16:47:07.757 INFO: OK
+16:47:07.759 INFO: RESULTS:
+16:47:07.759 INFO: RESULTS - transaction_aware_cpdk1.CPDKTestsTransactionAware.test_cpdk_HelloWorld: PASSED (38.77s)
+16:47:07.759 INFO: RESULTS - transaction_aware_cpdk1.CPDKTestsTransactionAware.test_cpdk_HelloWorld: -> CXL.IO_for_RC=(delta: 0, total: 1745), CXL.IO_for_EP=(delta: 82, total: 6877)
+16:47:07.759 INFO: RESULTS - transaction_aware_cpdk1.CPDKTestsTransactionAware.test_cpdk_cpdkMalloc_test_api: PASSED (39.26s)
+16:47:07.759 INFO: RESULTS - transaction_aware_cpdk1.CPDKTestsTransactionAware.test_cpdk_cpdkMalloc_test_api: -> CXL.IO_for_RC=(delta: 1, total: 1746), CXL.IO_for_EP=(delta: 77, total: 6954)
+16:47:07.759 INFO: RESULTS - transaction_aware_cpdk1.CPDKTestsTransactionAware.test_cpdk_cpdkMalloc_test_api_fill: PASSED (43.59s)
+16:47:07.759 INFO: RESULTS - transaction_aware_cpdk1.CPDKTestsTransactionAware.test_cpdk_cpdkMalloc_test_api_fill: -> CXL.IO_for_RC=(delta: 2, total: 1748), CXL.IO_for_EP=(delta: 78, total: 7032)
+16:47:07.768 INFO: SUMMARY:
+16:47:07.768 INFO: runtime () - Ran 3 tests in 121.619s
+16:47:07.768 INFO: runtime - OK - All required tests passed (successes=3, skipped=0, failures=0, errors=0)
+
+
+
 
 
 
