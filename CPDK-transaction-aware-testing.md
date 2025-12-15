@@ -27,7 +27,8 @@ cd /home/root/cxl-validation-suite && ./cpdkMalloc-test-stress
 cd /home/root/cxl-validation-suite && ./cpdk_HelloContinent
 cd /home/root/cxl-validation-suite && ./cpdk_HelloGalaxy
 cd /home/root/cxl-validation-suite && ./cpdk_HelloHemisphere
-cd /home/root/cxl-validation-suite && ./cpdk_HelloMars #failed
+# failed
+cd /home/root/cxl-validation-suite && ./cpdk_HelloMars
 cd /home/root/cxl-validation-suite &&  ./cpdk_HelloMoon
 ```
 
