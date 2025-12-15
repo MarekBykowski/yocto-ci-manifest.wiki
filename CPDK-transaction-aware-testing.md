@@ -39,8 +39,10 @@ cd /home/root/cxl-validation-suite && ./cpdk_HelloGalaxy
 cd /home/root/cxl-validation-suite && ./cpdk_HelloHemisphere
 ```
 ```
+#failed
 cd /home/root/cxl-validation-suite && ./cpdk_HelloMars
 ```
+./cpdk_HelloMoon
 
 
  
