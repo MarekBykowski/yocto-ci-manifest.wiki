@@ -51,7 +51,7 @@ tracker_tl_rc.txt
 ```
 tracker_tl_ep0.txt
 ```
-⚠️ I doesn't seem to have produced `cxl_tl_rc.txt`
+⚠️ I don't seem to have `cxl_tl_rc.txt` produced.
 
 All the trackers I have produced so far are these:
 ```
