@@ -9,7 +9,7 @@ How it runs:
 
 ## CPDK tests transaction aware
 
-**TODO:** To clear up! I created `2023_1215` directory on the `b2b` container but I probably run `2024.3_1` version...? 
+**TODO:** Check what version I'm running. I created `2023_1215` directory on the `b2b` container but I probably run `2024.3_1` version...? 
 
 ### Copy ssh public key from Guest to Host sp that Guest logs password-less
 
