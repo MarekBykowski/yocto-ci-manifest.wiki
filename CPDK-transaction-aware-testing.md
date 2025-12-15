@@ -55,7 +55,7 @@ tracker_tl_rc.txt
 tracker_tl_ep0.txt
 ```
 
-### How it going to look like?
+### How is it going to look like?
 
 ```
 16:47:07.757 INFO: Ran 3 tests in 121.619s
