@@ -76,17 +76,45 @@ total 332036
 ### How is it going to look like?
 
 ```
-16:50:49.541 INFO: OK
-16:50:49.542 INFO: RESULTS:
-16:50:49.543 INFO: RESULTS - transaction_aware_cpdk1.CPDKTestsTransactionAware.test_cpdk_HelloWorld: PASSED (41.32s)
-16:50:49.543 INFO: RESULTS - transaction_aware_cpdk1.CPDKTestsTransactionAware.test_cpdk_HelloWorld: -> CXL.IO_for_RC=(delta: 2, total: 1750), CXL.IO_for_EP=(delta: 81, total: 7113)
-16:50:49.543 INFO: RESULTS - transaction_aware_cpdk1.CPDKTestsTransactionAware.test_cpdk_cpdkMalloc_test_api: PASSED (41.80s)
-16:50:49.543 INFO: RESULTS - transaction_aware_cpdk1.CPDKTestsTransactionAware.test_cpdk_cpdkMalloc_test_api: -> CXL.IO_for_RC=(delta: 1, total: 1751), CXL.IO_for_EP=(delta: 78, total: 7191)
-16:50:49.543 INFO: RESULTS - transaction_aware_cpdk1.CPDKTestsTransactionAware.test_cpdk_cpdkMalloc_test_api_fill: PASSED (41.01s)
-16:50:49.543 INFO: RESULTS - transaction_aware_cpdk1.CPDKTestsTransactionAware.test_cpdk_cpdkMalloc_test_api_fill: -> CXL.IO_for_RC=(delta: 2, total: 1753), CXL.IO_for_EP=(delta: 81, total: 7272)
-16:50:49.552 INFO: SUMMARY:
-16:50:49.552 INFO: runtime () - Ran 3 tests in 124.136s
-16:50:49.552 INFO: runtime - OK - All required tests passed (successes=3, skipped=0, failures=0, errors=0)
+17:07:38.745 INFO: Ran 16 tests in 668.231s
+17:07:38.745 INFO: FAILED
+17:07:38.745 INFO:  (failures=3)
+17:07:38.748 INFO: RESULTS:
+17:07:38.748 INFO: RESULTS - transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_HelloContinent: PASSED (40.98s)
+17:07:38.748 INFO: RESULTS - transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_HelloContinent: -> CXL.IO_for_RC=(delta: 2, total: 1755), CXL.IO_for_EP=(delta: 77, total: 7349)
+17:07:38.749 INFO: RESULTS - transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_HelloHemisphere: PASSED (39.55s)
+17:07:38.749 INFO: RESULTS - transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_HelloHemisphere: -> CXL.IO_for_RC=(delta: 0, total: 1757), CXL.IO_for_EP=(delta: 81, total: 7508)
+17:07:38.749 INFO: RESULTS - transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_HelloMoon: PASSED (42.92s)
+17:07:38.749 INFO: RESULTS - transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_HelloMoon: -> CXL.IO_for_RC=(delta: 1, total: 1759), CXL.IO_for_EP=(delta: 81, total: 7667)
+17:07:38.749 INFO: RESULTS - transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_HelloWorld: PASSED (45.97s)
+17:07:38.749 INFO: RESULTS - transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_HelloWorld: -> CXL.IO_for_RC=(delta: 1, total: 1761), CXL.IO_for_EP=(delta: 77, total: 7822)
+17:07:38.749 INFO: RESULTS - transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_basic_test: PASSED (34.62s)
+17:07:38.749 INFO: RESULTS - transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_basic_test: -> CXL.IO_for_RC=(delta: 0, total: 1761), CXL.IO_for_EP=(delta: 0, total: 7822)
+17:07:38.749 INFO: RESULTS - transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_cpdkMalloc_test_api: PASSED (44.33s)
+17:07:38.749 INFO: RESULTS - transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_cpdkMalloc_test_api: -> CXL.IO_for_RC=(delta: 1, total: 1762), CXL.IO_for_EP=(delta: 82, total: 7904)
+17:07:38.749 INFO: RESULTS - transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_cpdkMalloc_test_api_fill: PASSED (46.03s)
+17:07:38.749 INFO: RESULTS - transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_cpdkMalloc_test_api_fill: -> CXL.IO_for_RC=(delta: 2, total: 1764), CXL.IO_for_EP=(delta: 77, total: 7981)
+17:07:38.749 INFO: RESULTS - transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_cpdkMalloc_test_stress: PASSED (52.51s)
+17:07:38.749 INFO: RESULTS - transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_cpdkMalloc_test_stress: -> CXL.IO_for_RC=(delta: 2, total: 1766), CXL.IO_for_EP=(delta: 77, total: 8058)
+17:07:38.749 INFO: RESULTS - transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_create_basic: PASSED (44.89s)
+17:07:38.750 INFO: RESULTS - transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_create_basic: -> CXL.IO_for_RC=(delta: 2, total: 1768), CXL.IO_for_EP=(delta: 82, total: 8140)
+17:07:38.750 INFO: RESULTS - transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_skipList_container_test: PASSED (30.87s)
+17:07:38.750 INFO: RESULTS - transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_skipList_container_test: -> CXL.IO_for_RC=(delta: 0, total: 1768), CXL.IO_for_EP=(delta: 0, total: 8140)
+17:07:38.750 INFO: RESULTS - transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_skipList_map_compare_test: PASSED (42.89s)
+17:07:38.750 INFO: RESULTS - transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_skipList_map_compare_test: -> CXL.IO_for_RC=(delta: 0, total: 1768), CXL.IO_for_EP=(delta: 0, total: 8140)
+17:07:38.750 INFO: RESULTS - transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_skipList_mt_test: PASSED (35.66s)
+17:07:38.750 INFO: RESULTS - transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_skipList_mt_test: -> CXL.IO_for_RC=(delta: 0, total: 1768), CXL.IO_for_EP=(delta: 0, total: 8140)
+17:07:38.750 INFO: RESULTS - transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_skipList_test: PASSED (34.86s)
+17:07:38.750 INFO: RESULTS - transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_skipList_test: -> CXL.IO_for_RC=(delta: 0, total: 1768), CXL.IO_for_EP=(delta: 0, total: 8140)
+17:07:38.750 INFO: RESULTS - transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_HelloGalaxy: FAILED (42.51s)
+17:07:38.750 INFO: RESULTS - transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_HelloGalaxy: -> CXL.IO_for_RC=(delta: 2, total: 1757), CXL.IO_for_EP=(delta: 78, total: 7427)
+17:07:38.750 INFO: RESULTS - transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_HelloMars: FAILED (43.11s)
+17:07:38.750 INFO: RESULTS - transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_HelloMars: -> CXL.IO_for_RC=(delta: 1, total: 1758), CXL.IO_for_EP=(delta: 78, total: 7586)
+17:07:38.750 INFO: RESULTS - transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_HelloSaturn: FAILED (46.54s)
+17:07:38.750 INFO: RESULTS - transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_HelloSaturn: -> CXL.IO_for_RC=(delta: 1, total: 1760), CXL.IO_for_EP=(delta: 78, total: 7745)
+17:07:38.760 INFO: SUMMARY:
+17:07:38.760 INFO: runtime () - Ran 16 tests in 668.232s
+17:07:38.760 INFO: runtime - FAIL - Required tests failed (successes=13, skipped=0, failures=3, errors=0)
 ```
 
 
