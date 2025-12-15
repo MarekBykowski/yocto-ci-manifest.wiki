@@ -1,5 +1,12 @@
 I have amended the `Yocto-Ci` tests so that on top of running the tests it collects the tracker statistics from each of the tests.
 
+
+How it runs:
+
+
+
+
+
 ## CPDK tests transaction aware
 
 I created `2023_1215` directory on the `b2b` container but I run probably `2024.3_1` version...? TODO 
