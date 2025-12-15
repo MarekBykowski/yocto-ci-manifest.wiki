@@ -3,9 +3,7 @@ I have amended the `Yocto-Ci` tests so that on top of running the tests it colle
 
 How it runs:
 
-
-<img width="1287" height="600" alt="image" src="https://github.com/user-attachments/assets/f2016c5d-27af-47ff-a045-6823942ec081" />
-
+<img width="1300" height="600" alt="image" src="https://github.com/user-attachments/assets/6f5a3d35-ea05-4194-abb1-3f1169cd1570" />
 
 ## CPDK tests transaction aware
 
