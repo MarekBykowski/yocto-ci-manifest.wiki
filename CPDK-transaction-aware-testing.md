@@ -1,9 +1,24 @@
 I have amended the `Yocto-Ci` tests so that on top of running the tests it collects the tracker statistics from each of the tests.
 
+### Copy ssh public key from Guest to Host sp that Guest logs password-less
+
 ```
 cat ~/.ssh/id_ed25519.pub | ssh user@10.0.2.2 \
   "mkdir -p ~/.ssh && chmod 700 ~/.ssh && cat >> ~/.ssh/authorized_keys && chmod 600 ~/.ssh/authorized_keys"
 ```
+
+### CPDK tests to run
+
+```
+cd /home/root/cxl-validation-suite && ./cpdkMalloc-test-api
+```
+```
+cd /home/root/cxl-validation-suite && cpdkMalloc-test-api-fill
+```
+
+
+
+### What to look for to count the transactions
 
 * For `CXL.MEM` grep for `>>>` and filter by `M2S_REQ` in the tracker 
 ```
@@ -17,5 +32,7 @@ tracker_tl_rc.txt
 ```
 tracker_tl_ep0.txt
 ```
+
+
 
 
