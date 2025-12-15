@@ -31,6 +31,10 @@ cd /home/root/cxl-validation-suite && ./cpdk_HelloHemisphere
 cd /home/root/cxl-validation-suite && ./cpdk_HelloMars
 cd /home/root/cxl-validation-suite && ./cpdk_HelloMoon
 cd /home/root/cxl-validation-suite && ./cpdk_HelloSaturn
+cd /home/root/cxl-validation-suite && ./cpdk_HelloWorld
+cd /home/root/cxl-validation-suite && ./cpdk_basic_test
+cd /home/root/cxl-validation-suite && ./cpdk_create_basic
+
 ```
 
 
