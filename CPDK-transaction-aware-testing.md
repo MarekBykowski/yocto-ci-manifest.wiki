@@ -4,10 +4,7 @@ I have amended the `Yocto-Ci` tests so that on top of running the tests it colle
 How it runs:
 
 
-<img width="1274" height="600" alt="image" src="https://github.com/user-attachments/assets/c6a59e68-7691-4e7b-8d97-a296ec5e7136" />
-
-
-
+<img width="1287" height="600" alt="image" src="https://github.com/user-attachments/assets/f2016c5d-27af-47ff-a045-6823942ec081" />
 
 
 ## CPDK tests transaction aware
