@@ -15,7 +15,7 @@ tracker_tl_rc.txt
 ```
 * For `CXL.IO` for `EP`, grep for `==>` in the tracker 
 ```
-tracker_tl_ep.txt
+tracker_tl_ep0.txt
 ```
 
 
