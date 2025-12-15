@@ -11,7 +11,7 @@ How it runs:
 
 **TODO:** Check what version I'm running. I created `2023_1215` directory on the `b2b` container but I probably run `2024.3_1` version...? 
 
-### Copy ssh public key from Guest to Host sp that Guest logs password-less
+### Copy ssh public key from Guest to Host so that Guest can pull the trackers
 
 ```
 cat ~/.ssh/id_ed25519.pub | ssh user@10.0.2.2 \
