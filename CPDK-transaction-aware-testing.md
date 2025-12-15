@@ -40,6 +40,21 @@ cd /home/root/cxl-validation-suite && ./skipList-mt-test
 cd /home/root/cxl-validation-suite && ./skipList-test
 ```
 
+### What to look for to count the transactions
+
+* ⚠️ For `CXL.MEM` grep for `>>>` and filter by `M2S_REQ` in the tracker 
+```
+~cxl_tl_rc.txt~
+```
+* For `CXL.IO` for `RC`, grep for `Consumed by local D0_F0` in the tracker 
+```
+tracker_tl_rc.txt
+```
+* For `CXL.IO` for `EP`, grep for `==>` in the tracker 
+```
+tracker_tl_ep0.txt
+```
+
 All the trackers I have produced so far are these:
 ```
 mbykowsx@b2b:~/test1$ ll -rt
@@ -57,22 +72,6 @@ total 332036
 -rw-rw-r-- 1 mbykowsx mbykowsx 151752704 Dec 15 16:50 tracker_phy_rc.txt
 -rw-rw-r-- 1 mbykowsx mbykowsx   4100096 Dec 15 16:50 tracker_dll_rc.txt
 -rw-rw-r-- 1 mbykowsx mbykowsx   7049216 Dec 15 16:50 tracker_tl_rc.txt
-```
-
-
-### What to look for to count the transactions
-
-* For `CXL.MEM` grep for `>>>` and filter by `M2S_REQ` in the tracker 
-```
-~cxl_tl_rc.txt~
-```
-* For `CXL.IO` for `RC`, grep for `Consumed by local D0_F0` in the tracker 
-```
-tracker_tl_rc.txt
-```
-* For `CXL.IO` for `EP`, grep for `==>` in the tracker 
-```
-tracker_tl_ep0.txt
 ```
 
 ### How is it going to look like?
