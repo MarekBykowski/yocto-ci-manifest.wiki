@@ -37,13 +37,11 @@ cd /home/root/cxl-validation-suite && ./cpdk_HelloSaturn
 cd /home/root/cxl-validation-suite && ./cpdk_HelloWorld
 cd /home/root/cxl-validation-suite && ./cpdk_basic_test
 cd /home/root/cxl-validation-suite && ./cpdk_create_basic
-
+cd /home/root/cxl-validation-suite && ./skipList-container-test
+cd /home/root/cxl-validation-suite && ./skipList-map-compare-test
+cd /home/root/cxl-validation-suite && ./skipList-mt-test
+cd /home/root/cxl-validation-suite && ./skipList-test
 ```
-
-
- 
-
-
 
 ### What to look for to count the transactions
 
