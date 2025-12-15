@@ -1,3 +1,7 @@
+## CPDK tests transaction aware
+
+I created `2023_1215` directory on the `b2b` container but I run probably `2024.3_1` version...? TODO 
+
 I have amended the `Yocto-Ci` tests so that on top of running the tests it collects the tracker statistics from each of the tests.
 
 ### Copy ssh public key from Guest to Host sp that Guest logs password-less
@@ -21,6 +25,8 @@ cd /home/root/cxl-validation-suite && ./cpdkMalloc-test-stress
 ```
 ./cpdk_HelloContinent
 ```
+./cpdk_HelloGalaxy
+ 
 
 
 
