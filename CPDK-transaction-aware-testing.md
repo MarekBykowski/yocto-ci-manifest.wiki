@@ -22,14 +22,15 @@ cat ~/.ssh/id_ed25519.pub | ssh user@10.0.2.2 \
 
 ```
 cd /home/root/cxl-validation-suite && ./cpdkMalloc-test-api
-cd /home/root/cxl-validation-suite && cpdkMalloc-test-api-fill
+cd /home/root/cxl-validation-suite && ./cpdkMalloc-test-api-fill
 cd /home/root/cxl-validation-suite && ./cpdkMalloc-test-stress
 cd /home/root/cxl-validation-suite && ./cpdk_HelloContinent
 cd /home/root/cxl-validation-suite && ./cpdk_HelloGalaxy
 cd /home/root/cxl-validation-suite && ./cpdk_HelloHemisphere
 # failed
 cd /home/root/cxl-validation-suite && ./cpdk_HelloMars
-cd /home/root/cxl-validation-suite &&  ./cpdk_HelloMoon
+cd /home/root/cxl-validation-suite && ./cpdk_HelloMoon
+cd /home/root/cxl-validation-suite && ./cpdk_HelloSaturn
 ```
 
 
