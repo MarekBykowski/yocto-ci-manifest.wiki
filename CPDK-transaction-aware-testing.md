@@ -78,18 +78,17 @@ tracker_tl_ep0.txt
 ### How is it going to look like?
 
 ```
-16:47:07.757 INFO: Ran 3 tests in 121.619s
-16:47:07.757 INFO: OK
-16:47:07.759 INFO: RESULTS:
-16:47:07.759 INFO: RESULTS - transaction_aware_cpdk1.CPDKTestsTransactionAware.test_cpdk_HelloWorld: PASSED (38.77s)
-16:47:07.759 INFO: RESULTS - transaction_aware_cpdk1.CPDKTestsTransactionAware.test_cpdk_HelloWorld: -> CXL.IO_for_RC=(delta: 0, total: 1745), CXL.IO_for_EP=(delta: 82, total: 6877)
-16:47:07.759 INFO: RESULTS - transaction_aware_cpdk1.CPDKTestsTransactionAware.test_cpdk_cpdkMalloc_test_api: PASSED (39.26s)
-16:47:07.759 INFO: RESULTS - transaction_aware_cpdk1.CPDKTestsTransactionAware.test_cpdk_cpdkMalloc_test_api: -> CXL.IO_for_RC=(delta: 1, total: 1746), CXL.IO_for_EP=(delta: 77, total: 6954)
-16:47:07.759 INFO: RESULTS - transaction_aware_cpdk1.CPDKTestsTransactionAware.test_cpdk_cpdkMalloc_test_api_fill: PASSED (43.59s)
-16:47:07.759 INFO: RESULTS - transaction_aware_cpdk1.CPDKTestsTransactionAware.test_cpdk_cpdkMalloc_test_api_fill: -> CXL.IO_for_RC=(delta: 2, total: 1748), CXL.IO_for_EP=(delta: 78, total: 7032)
-16:47:07.768 INFO: SUMMARY:
-16:47:07.768 INFO: runtime () - Ran 3 tests in 121.619s
-16:47:07.768 INFO: runtime - OK - All required tests passed (successes=3, skipped=0, failures=0, errors=0)
+16:50:49.541 INFO: OK
+16:50:49.542 INFO: RESULTS:
+16:50:49.543 INFO: RESULTS - transaction_aware_cpdk1.CPDKTestsTransactionAware.test_cpdk_HelloWorld: PASSED (41.32s)
+16:50:49.543 INFO: RESULTS - transaction_aware_cpdk1.CPDKTestsTransactionAware.test_cpdk_HelloWorld: -> CXL.IO_for_RC=(delta: 2, total: 1750), CXL.IO_for_EP=(delta: 81, total: 7113)
+16:50:49.543 INFO: RESULTS - transaction_aware_cpdk1.CPDKTestsTransactionAware.test_cpdk_cpdkMalloc_test_api: PASSED (41.80s)
+16:50:49.543 INFO: RESULTS - transaction_aware_cpdk1.CPDKTestsTransactionAware.test_cpdk_cpdkMalloc_test_api: -> CXL.IO_for_RC=(delta: 1, total: 1751), CXL.IO_for_EP=(delta: 78, total: 7191)
+16:50:49.543 INFO: RESULTS - transaction_aware_cpdk1.CPDKTestsTransactionAware.test_cpdk_cpdkMalloc_test_api_fill: PASSED (41.01s)
+16:50:49.543 INFO: RESULTS - transaction_aware_cpdk1.CPDKTestsTransactionAware.test_cpdk_cpdkMalloc_test_api_fill: -> CXL.IO_for_RC=(delta: 2, total: 1753), CXL.IO_for_EP=(delta: 81, total: 7272)
+16:50:49.552 INFO: SUMMARY:
+16:50:49.552 INFO: runtime () - Ran 3 tests in 124.136s
+16:50:49.552 INFO: runtime - OK - All required tests passed (successes=3, skipped=0, failures=0, errors=0)
 ```
 
 
