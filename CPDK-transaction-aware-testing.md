@@ -47,7 +47,8 @@ Looks like just 5x of them form the basis:
 - **cpdk_HelloGalaxy**
 
 
-[Description of the tests](files/Summary_For_Tests.xlsx)
+[Summary description of the tests](files/Summary_For_Tests.xlsx)
+[Tests Overview](files/CPDKUserOverviewRev1.1.pdf)
 
 ### What to look for to count the transactions
 
