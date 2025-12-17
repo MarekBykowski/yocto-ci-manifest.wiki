@@ -3,7 +3,7 @@ CDPK tests
 
 
 Exec   name | Test name | Number of threads | Number of objects | Additional pages per object | Number of words in a page that utilized in test | Data   test algorithm | Data object location | Sync object location
--- | -- | -- | -- | -- | -- | -- | -- | --
+---|---|---|---|---|---|---|---|---
 cpdk_HelloWorld | HelloWorld | Number of HW cores | 2 | 3 | 256 |   |   | v | v | v | Allocate in CXL   memory if present | Allocate in CXL   memory if present
 cpdk_HelloContinent | HelloContiment | 1 | 1 | 1 | 8 |   | v |   |   |   | Allocate in CXL   memory if present | Allocate in CXL   memory if present
 cpdk_HelloHemisphere | HelloHemisphere | 1 | 2 | 0 | 4 | v |   |   |   | v | Allocate in CXL   memory if present | Allocate in CXL   memory if present
