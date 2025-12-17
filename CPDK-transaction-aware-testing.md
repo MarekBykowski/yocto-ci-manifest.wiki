@@ -131,6 +131,57 @@ total 332036
 
 ### Expedite the results in json format
 
+cat `data/runtime-results/testresults.json`
+```
+{
+   "runtime_core-image-cxl-sdk_cxlx86-64_20251217164949": {                    
+        "configuration": {                                                      
+            "BBLAYERS": "/yocto/yocto/poky/meta   /yocto/yocto/poky/meta-poky   /yocto/yocto/poky/meta-yocto-bsp   /yocto/yocto/poky/../meta-cxl   /yocto/yocto/poky/../meta-openembedded/meta-oe   /yocto/yocto/poky/../meta-openembedded/meta-python",
+            "DATETIME": null,                                                   
+            "DISTRO": "poky",                                                   
+            "IMAGE_BASENAME": "core-image-cxl-sdk",                             
+            "MACHINE": "cxlx86-64",                                             
+            "TEST_TYPE": "runtime"                                              
+        },                                                                      
+        "result": {                                                             
+            "transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_HelloContinent": {
+                "duration": 49.68581438064575,                                  
+                "status": "PASSED"                                              
+            },                                                                  
+            "transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_HelloGalaxy": {
+                "duration": 49.02752184867859,                                  
+                "log": "Traceback (most recent call last):\n  File \"/home/mbykowsx/yocto/meta-cxl/lib/oeqa/runtime/cases/transaction_aware_cpdk.py\", line 54, in test_cpdk_HelloGalaxy\n    self.assertEqual(status, 0, \"Test failed. Retry\")\nAssertionError: 246 != 0 : Test failed. Retry\n",
+                "status": "FAILED"                                              
+            },                                                                  
+            "transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_HelloHemisphere": {
+                "duration": 56.39386606216431,                                  
+                "status": "PASSED"                                              
+            },                                                                  
+            "transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_HelloMars": {
+                "duration": 50.33811640739441,                                  
+                "log": "Traceback (most recent call last):\n  File \"/home/mbykowsx/yocto/meta-cxl/lib/oeqa/runtime/cases/transaction_aware_cpdk.py\", line 46, in test_cpdk_HelloMars\n    self.assertEqual(status, 0, \"Test failed. Retry\")\nAssertionError: 136 != 0 : Test failed. Retry\n",
+                "status": "FAILED"                                              
+            },                                                                  
+            "transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_HelloMoon": {
+                "duration": 51.674163579940796,                                 
+                "status": "PASSED"                                              
+            },                                                                  
+            "transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_HelloSaturn": {
+                "duration": 51.556082010269165,                                 
+                "log": "Traceback (most recent call last):\n  File \"/home/mbykowsx/yocto/meta-cxl/lib/oeqa/runtime/cases/transaction_aware_cpdk.py\", line 50, in test_cpdk_HelloSaturn\n    self.assertEqual(status, 0, \"Test failed. Retry\")\nAssertionError: 136 != 0 : Test failed. Retry\n",
+                "status": "FAILED"                                              
+            },                                                                  
+            "transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_HelloWorld": {
+                "duration": 53.16220450401306,                                  
+                "status": "PASSED"                                              
+            }                                                                   
+        }                                                                       
+    }                                                                           
+}                       
+```
+
+
+
 | Run ID | Test name | Status | Duration (s) | Error |
 |-------|----------|--------|--------------|-------|
 | runtime_core-image-cxl-sdk_cxlx86-64_20251215165630 | test_cpdk_HelloContinent | PASSED | 40.98 |  |
