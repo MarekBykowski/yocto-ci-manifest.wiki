@@ -1,4 +1,4 @@
-I have amended the `Yocto-Ci` tests so that it collects the tracker statistics along checking the tests results.
+I have amended the `Yocto-Ci` tests so that along running the tests it collects the tracker statistics.
 
 
 How it runs:
