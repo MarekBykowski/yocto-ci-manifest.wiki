@@ -129,7 +129,7 @@ total 332036
 17:07:38.760 INFO: runtime - FAIL - Required tests failed (successes=13, skipped=0, failures=3, errors=0)
 ```
 
-### Expetite results to json format
+### Expedite the results in json format
 
 | Run ID | Test name | Status | Duration (s) | Error |
 |-------|----------|--------|--------------|-------|
