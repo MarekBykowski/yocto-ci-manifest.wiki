@@ -1,7 +1,7 @@
 CDPK tests
 
 
-| Rest | Description | 
+| Test | Description | 
 |-----------------|----------------|
 | cpdkMalloc-test-api ||
 | cpdkMalloc-test-api-fill ||
