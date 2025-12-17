@@ -56,11 +56,11 @@ Looks like just 5x of them are of interest:
 ```
 cxl_tl_rc.txt
 ```
-* for `CXL.IO` for `RC`, count 'Consumed by local D0_F0:' events from tracker_tl_rc.txt
+* for `CXL.IO for RC`, count `Consumed by local D0_F0:` events from `tracker_tl_rc.txt`
 ```
 tracker_tl_rc.txt
 ```
-* for `CXL.IO` for `EP`, Count '==>' events from tracker_tl_ep0.txt (CXL.IO for EP)
+* for `CXL.IO for EP`, Count `==>` events from `tracker_tl_ep0.txt`
 ```
 tracker_tl_ep0.txt
 ```
