@@ -170,5 +170,20 @@ total 332036
 | runtime_core-image-cxl-sdk_cxlx86-64_20251217163910 | test_cpdk_HelloMoon | PASSED | 52.89 |  |
 | runtime_core-image-cxl-sdk_cxlx86-64_20251217163910 | test_cpdk_HelloSaturn | FAILED | 49.97 | AssertionError: 136 != 0 : Test failed. Retry |
 | runtime_core-image-cxl-sdk_cxlx86-64_20251217163910 | test_cpdk_HelloWorld | PASSED | 50.70 |  |
+| runtime_core-image-cxl-sdk_cxlx86-64_20251217161414 | test_cpdk_HelloWorld | PASSED | 49.91 |  |
+| runtime_core-image-cxl-sdk_cxlx86-64_20251217163910 | test_cpdk_HelloContinent | PASSED | 51.88 |  |
+| runtime_core-image-cxl-sdk_cxlx86-64_20251217163910 | test_cpdk_HelloGalaxy | FAILED | 51.76 | AssertionError: 246 != 0 : Test failed. Retry |
+| runtime_core-image-cxl-sdk_cxlx86-64_20251217163910 | test_cpdk_HelloHemisphere | PASSED | 51.26 |  |
+| runtime_core-image-cxl-sdk_cxlx86-64_20251217163910 | test_cpdk_HelloMars | FAILED | 49.22 | AssertionError: 136 != 0 : Test failed. Retry |
+| runtime_core-image-cxl-sdk_cxlx86-64_20251217163910 | test_cpdk_HelloMoon | PASSED | 52.89 |  |
+| runtime_core-image-cxl-sdk_cxlx86-64_20251217163910 | test_cpdk_HelloSaturn | FAILED | 49.97 | AssertionError: 136 != 0 : Test failed. Retry |
+| runtime_core-image-cxl-sdk_cxlx86-64_20251217163910 | test_cpdk_HelloWorld | PASSED | 50.70 |  |
+| runtime_core-image-cxl-sdk_cxlx86-64_20251217164949 | test_cpdk_HelloContinent | PASSED | 49.69 |  |
+| runtime_core-image-cxl-sdk_cxlx86-64_20251217164949 | test_cpdk_HelloGalaxy | FAILED | 49.03 | AssertionError: 246 != 0 : Test failed. Retry |
+| runtime_core-image-cxl-sdk_cxlx86-64_20251217164949 | test_cpdk_HelloHemisphere | PASSED | 56.39 |  |
+| runtime_core-image-cxl-sdk_cxlx86-64_20251217164949 | test_cpdk_HelloMars | FAILED | 50.34 | AssertionError: 136 != 0 : Test failed. Retry |
+| runtime_core-image-cxl-sdk_cxlx86-64_20251217164949 | test_cpdk_HelloMoon | PASSED | 51.67 |  |
+| runtime_core-image-cxl-sdk_cxlx86-64_20251217164949 | test_cpdk_HelloSaturn | FAILED | 51.56 | AssertionError: 136 != 0 : Test failed. Retry |
+| runtime_core-image-cxl-sdk_cxlx86-64_20251217164949 | test_cpdk_HelloWorld | PASSED | 53.16 |  |
 
 
