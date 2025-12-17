@@ -37,6 +37,19 @@ cd /home/root/cxl-validation-suite && ./skipList-mt-test
 cd /home/root/cxl-validation-suite && ./skipList-test
 ```
 
+Looks like just 5x of them form the basis:
+- **cpdk_HelloWorld**
+- **cpdk_HelloContinent**
+- **cpdk_HelloHemisphere**
+- **cpdk_HelloMoon**
+- **cpdk_HelloMars**
+- **cpdk_HelloSaturn**
+- **cpdk_HelloGalaxy**
+
+
+[Summary description of the tests](files/Summary_For_Tests.xlsx)
+[Tests Overview](files/CPDKUserOverviewRev1.1.pdf)
+
 ### What to look for to count the transactions
 
 * for `CXL.MEM` grep for `>>>` and filter by `M2S_REQ` in the tracker 
