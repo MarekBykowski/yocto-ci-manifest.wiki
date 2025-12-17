@@ -37,7 +37,7 @@ cd /home/root/cxl-validation-suite && ./skipList-mt-test
 cd /home/root/cxl-validation-suite && ./skipList-test
 ```
 
-Looks like just 5x of them form the basis cpdk_HelloWorld, cpdk_HelloContinent, cpdk_HelloHemisphere, cpdk_HelloMoon, cpdk_HelloMars, cpdk_HelloSaturn, cpdk_HelloGalaxy
+Looks like just 5x of them form the basis **cpdk_HelloWorld**, **cpdk_HelloContinent**, **cpdk_HelloHemisphere**, **cpdk_HelloMoon**, **cpdk_HelloMars**, **cpdk_HelloSaturn**, **cpdk_HelloGalaxy**
 
 
 [Description of the tests](files/Summary_For_Tests.xlsx)
