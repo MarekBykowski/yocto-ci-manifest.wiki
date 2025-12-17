@@ -37,7 +37,7 @@ cd /home/root/cxl-validation-suite && ./skipList-mt-test
 cd /home/root/cxl-validation-suite && ./skipList-test
 ```
 
-Looks like just 5x of them are fundamentals:
+Looks like just 5x of them are of interest:
 - **cpdk_HelloWorld**
 - **cpdk_HelloContinent**
 - **cpdk_HelloHemisphere**
