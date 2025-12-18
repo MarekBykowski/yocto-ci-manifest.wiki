@@ -180,3 +180,23 @@ cat `data/runtime-results/testresults.json`
     }                                                                           
 }           
 ```
+
+# Test Run: `runtime_core-image-cxl-sdk_cxlx86-64_20251218191927`               
+                                                                                
+## Configuration                                                                
+                                                                                
+| Key | Value |                                                                 
+|-----|-------|                                                                 
+| BBLAYERS | `/yocto/yocto/poky/meta   /yocto/yocto/poky/meta-poky   /yocto/yocto/poky/meta-yocto-bsp   /yocto/yocto/poky/../meta-cxl   /yocto/yocto/poky/../meta-openembedded/meta-oe   /yocto/yocto/poky/../meta-openembedded/meta-python` |
+| DATETIME | n/a |                                                              
+| DISTRO | poky |                                                               
+| IMAGE_BASENAME | core-image-cxl-sdk |                                         
+| MACHINE | cxlx86-64 |                                                         
+| TEST_TYPE | runtime |                                                         
+                                                                                
+## Test Results                                                                 
+                                                                                
+| Test Case | Status | Duration (s) | CXL.IO EP ? | CXL.IO EP Total | CXL.IO RC ? | CXL.IO RC Total |
+|-----------|--------|--------------|-------------|-----------------|-------------|-----------------|
+| `transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_HelloContinent` | ? PASSED | 61.19 | 76 | 12009 | 1 | 1817 |
+| `transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_HelloWorld` | ? PASSED | 60.58 | 82 | 12091 | 1 | 1818 |
