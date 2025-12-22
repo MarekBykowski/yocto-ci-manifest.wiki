@@ -208,9 +208,11 @@ cat `data/runtime-results/testresults.json`
 }           
 ```
 
-### Test Run: `runtime_core-image-cxl-sdk_cxlx86-64_20251222140324`             
+### Test Runs           
+
+#### Test Run: `runtime_core-image-cxl-sdk_cxlx86-64_20251222140324`            
                                                                                 
-#### Configuration                                                              
+##### Configuration                                                             
                                                                                 
 | Key | Value |                                                                 
 |-----|-------|                                                                 
@@ -221,7 +223,7 @@ cat `data/runtime-results/testresults.json`
 | MACHINE | cxlx86-64 |                                                         
 | TEST_TYPE | runtime |                                                         
                                                                                 
-#### Test Results                                                               
+##### Test Results                                                              
                                                                                 
 | Test Case | Status | Duration (s) | CXL.IO EP | CXL.IO EP Total | CXL.IO RC | CXL.IO RC Total |
 |-----------|--------|--------------|-------------|-----------------|-------------|-----------------|
