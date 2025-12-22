@@ -208,9 +208,9 @@ cat `data/runtime-results/testresults.json`
 }           
 ```
 
-# Test Run: `runtime_core-image-cxl-sdk_cxlx86-64_20251218191927`               
+### Test Run: `runtime_core-image-cxl-sdk_cxlx86-64_20251222140324`             
                                                                                 
-## Configuration                                                                
+#### Configuration                                                              
                                                                                 
 | Key | Value |                                                                 
 |-----|-------|                                                                 
@@ -221,9 +221,14 @@ cat `data/runtime-results/testresults.json`
 | MACHINE | cxlx86-64 |                                                         
 | TEST_TYPE | runtime |                                                         
                                                                                 
-## Test Results                                                                 
+#### Test Results                                                               
                                                                                 
-| Test Case | Status | Duration (s) | CXL.IO EP ? | CXL.IO EP Total | CXL.IO RC ? | CXL.IO RC Total |
+| Test Case | Status | Duration (s) | CXL.IO EP | CXL.IO EP Total | CXL.IO RC | CXL.IO RC Total |
 |-----------|--------|--------------|-------------|-----------------|-------------|-----------------|
-| `transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_HelloContinent` | ? PASSED | 61.19 | 76 | 12009 | 1 | 1817 |
-| `transaction_aware_cpdk.CPDKTestsTransactionAware.test_cpdk_HelloWorld` | ? PASSED | 60.58 | 82 | 12091 | 1 | 1818 |
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloContinent` | [PASS] | 59.44 | 76 | 12167 | 1 | 1819 |
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloGalaxy` | [FAIL] | 59.77 | 81 | 12248 | 1 | 1820 |
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloHemisphere` | [PASS] | 55.59 | 77 | 12325 | 1 | 1821 |
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloMars` | [FAIL] | 58.05 | 81 | 12406 | 1 | 1822 |
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloMoon` | [PASS] | 61.5 | 77 | 12483 | 1 | 1823 |
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloSaturn` | [FAIL] | 60.12 | 81 | 12564 | 1 | 1824 |
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloWorld` | [PASS] | 62.61 | 77 | 12641 | 1 | 1825 |
