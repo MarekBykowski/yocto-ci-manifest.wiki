@@ -234,3 +234,29 @@ cat `data/runtime-results/testresults.json`
 | `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloMoon` | [PASS] | 61.5 | 77 | 12483 | 1 | 1823 |
 | `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloSaturn` | [FAIL] | 60.12 | 81 | 12564 | 1 | 1824 |
 | `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloWorld` | [PASS] | 62.61 | 77 | 12641 | 1 | 1825 |
+
+#### Test Run: `runtime_core-image-cxl-sdk_cxlx86-64_20251222150557`
+
+##### Configuration
+
+| Key | Value |
+|-----|-------|
+| BBLAYERS | `/yocto/yocto/poky/meta   /yocto/yocto/poky/meta-poky   /yocto/yocto/poky/meta-yocto-bsp   /yocto/yocto/poky/../meta-cxl   /yocto/yocto/poky/../meta-openembedded/meta-oe   /yocto/yocto/poky/../meta-openembedded/meta-python` |
+| DATETIME | n/a |
+| DISTRO | poky |
+| IMAGE_BASENAME | core-image-cxl-sdk |
+| MACHINE | cxlx86-64 |
+| TEST_TYPE | runtime |
+
+##### Test Results
+
+| Test Case | Status | Duration (s) | CXL.IO EP | CXL.IO EP Total | CXL.IO RC | CXL.IO RC Total |
+|-----------|--------|--------------|-------------|-----------------|-------------|-----------------|
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloContinent` | PASS | 65.21 | 81 | 12722 | 1 | 1826 |
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloGalaxy` | FAIL | 59.24 | 77 | 12799 | 2 | 1828 |
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloHemisphere` | PASS | 63.54 | 81 | 12880 | 0 | 1828 |
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloMars` | FAIL | 60.8 | 77 | 12957 | 1 | 1829 |
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloMoon` | PASS | 63.2 | 81 | 13038 | 1 | 1830 |
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloSaturn` | FAIL | 59.19 | 77 | 13115 | 1 | 1831 |
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloWorld` | PASS | 65.95 | 81 | 13196 | 1 | 1832 |
+
