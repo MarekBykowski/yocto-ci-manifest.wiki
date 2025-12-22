@@ -129,6 +129,33 @@ total 332036
 17:07:38.760 INFO: runtime - FAIL - Required tests failed (successes=13, skipped=0, failures=3, errors=0)
 ```
 
+### Run CPDK hello* tests
+
+```
+14:10:21.871 INFO: ----------------------------------------------------------------------
+14:10:21.871 INFO: Ran 7 tests in 417.085s
+14:10:21.871 INFO: FAILED
+14:10:21.872 INFO:  (failures=3)
+14:10:21.873 INFO: RESULTS:
+14:10:21.873 INFO: RESULTS - transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloContinent: PASSED (59.44s)
+14:10:21.873 INFO: RESULTS - transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloContinent: -> CXL.IO_for_RC=(delta: 1, total: 1819), CXL.IO_for_EP=(delta: 76, total: 12167)
+14:10:21.874 INFO: RESULTS - transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloHemisphere: PASSED (55.59s)
+14:10:21.874 INFO: RESULTS - transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloHemisphere: -> CXL.IO_for_RC=(delta: 1, total: 1821), CXL.IO_for_EP=(delta: 77, total: 12325)
+14:10:21.874 INFO: RESULTS - transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloMoon: PASSED (61.50s)
+14:10:21.874 INFO: RESULTS - transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloMoon: -> CXL.IO_for_RC=(delta: 1, total: 1823), CXL.IO_for_EP=(delta: 77, total: 12483)
+14:10:21.874 INFO: RESULTS - transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloWorld: PASSED (62.61s)
+14:10:21.874 INFO: RESULTS - transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloWorld: -> CXL.IO_for_RC=(delta: 1, total: 1825), CXL.IO_for_EP=(delta: 77, total: 12641)
+14:10:21.874 INFO: RESULTS - transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloGalaxy: FAILED (59.77s)
+14:10:21.874 INFO: RESULTS - transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloGalaxy: -> CXL.IO_for_RC=(delta: 1, total: 1820), CXL.IO_for_EP=(delta: 81, total: 12248)
+14:10:21.874 INFO: RESULTS - transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloMars: FAILED (58.05s)
+14:10:21.874 INFO: RESULTS - transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloMars: -> CXL.IO_for_RC=(delta: 1, total: 1822), CXL.IO_for_EP=(delta: 81, total: 12406)
+14:10:21.874 INFO: RESULTS - transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloSaturn: FAILED (60.12s)
+14:10:21.874 INFO: RESULTS - transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloSaturn: -> CXL.IO_for_RC=(delta: 1, total: 1824), CXL.IO_for_EP=(delta: 81, total: 12564)
+14:10:21.877 INFO: SUMMARY:
+14:10:21.877 INFO: runtime () - Ran 7 tests in 417.087s
+14:10:21.877 INFO: runtime - FAIL - Required tests failed (successes=4, skipped=0, failures=3, errors=0)
+```
+
 ### Expedite the results in json format
 
 cat `data/runtime-results/testresults.json`
