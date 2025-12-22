@@ -85,7 +85,7 @@ total 332036
 -rw-rw-r-- 1 mbykowsx mbykowsx   7049216 Dec 15 16:50 tracker_tl_rc.txt
 ```
 
-### How is it going to look like?
+### Run all the CPDK tests
 
 ```
 17:07:38.745 INFO: Ran 16 tests in 668.231s
