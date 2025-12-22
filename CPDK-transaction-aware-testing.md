@@ -208,7 +208,7 @@ cat `data/runtime-results/testresults.json`
 }           
 ```
 
-### Test Runs           
+### Test Runs retrived JSON file       
 
 #### Test Run: `runtime_core-image-cxl-sdk_cxlx86-64_20251222140324`            
                                                                                 
