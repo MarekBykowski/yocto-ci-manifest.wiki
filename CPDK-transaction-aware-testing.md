@@ -188,7 +188,13 @@ cat `data/runtime-results/testresults.json`
 | `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloMoon` | [PASS] | 3467.06 | 81 | 3534 | 0 | 1695 | 4923 | 63240 |
 | `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloWorld` | [PASS] | 17407.1 | 81 | 3692 | 1 | 1697 | 2066 | 84513 |
                                                                                 
-
-
-  
-                                                                               
+##### Test Results                                                                 
+                                                                                
+| Test Case | Status | Duration (s) | EP delta | EP total | RC delta | RC total | MEM delta | MEM total |
+|-----------|--------|--------------|----------|----------|----------|----------|-----------|-----------|
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloGalaxy` | [FAIL] | 39.89 | 82 | 3376 | 1 | 1698 | 87 | 5014 |
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloSaturn` | [FAIL] | 1094.32 | 77 | 3611 | 1 | 1701 | 2891 | 79587 |
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloContinent` | [PASS] | 904.25 | 79 | 3294 | 0 | 1697 | 4927 | 4927 |
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloMars` | [PASS] | 9536.41 | 77 | 3453 | 1 | 1699 | 51820 | 56834 |
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloMoon` | [PASS] | 3510.33 | 81 | 3534 | 1 | 1700 | 3637 | 60767 |
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloWorld` | [PASS] | 17044.82 | 81 | 3692 | 1 | 1702 | 2075 | 85127 |
