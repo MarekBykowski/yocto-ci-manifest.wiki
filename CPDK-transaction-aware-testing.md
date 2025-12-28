@@ -12,7 +12,8 @@ How it runs:
 ### Copy ssh public key from Guest to Host so that Guest can pull the trackers
 
 ```
-cat ~/.ssh/id_ed25519.pub | ssh user@10.0.2.2 \
+# Put your <user> below
+cat ~/.ssh/id_ed25519.pub | ssh >user>@10.0.2.2 \
   "mkdir -p ~/.ssh && chmod 700 ~/.ssh && cat >> ~/.ssh/authorized_keys && chmod 600 ~/.ssh/authorized_keys"
 ```
 
@@ -259,4 +260,53 @@ cat `data/runtime-results/testresults.json`
 | `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloMoon` | PASS | 63.2 | 81 | 13038 | 1 | 1830 |
 | `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloSaturn` | FAIL | 59.19 | 77 | 13115 | 1 | 1831 |
 | `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloWorld` | PASS | 65.95 | 81 | 13196 | 1 | 1832 |
+
+
+
+#### Test Run: `runtime_core-image-cxl-sdk_cxlx86-64_20251227231123`            
+                                                                                
+##### Configuration                                                             
+                                                                                
+| Key | Value |                                                                 
+|-----|-------|                                                                 
+| BBLAYERS | `/yocto/yocto/poky/meta   /yocto/yocto/poky/meta-poky   /yocto/yocto/poky/meta-yocto-bsp   /yocto/yocto/poky/../meta-cxl   /yocto/yocto/poky/../meta-openembedded/meta-oe   /yocto/yocto/poky/../meta-openembedded/meta-python` |
+| DATETIME | n/a |                                                              
+| DISTRO | poky |                                                               
+| IMAGE_BASENAME | core-image-cxl-sdk |                                         
+| MACHINE | cxlx86-64 |                                                         
+| TEST_TYPE | runtime |                                                         
+                                                                                
+##### Test Results                                                              
+                                                                                
+| Test Case | Status | Duration (s) | CXL.IO EP | CXL.IO EP Total | CXL.IO RC | CXL.IO RC Total |
+|-----------|--------|--------------|-------------|-----------------|-------------|-----------------|
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloContinent` | PASS | 909.77 | 79 | 3294 | 0 | 1692 |
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloGalaxy` | FAIL | 40.27 | 82 | 3376 | 1 | 1693 |
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloMars` | PASS | 9550.56 | 77 | 3453 | 2 | 1695 |
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloMoon` | PASS | 3467.06 | 81 | 3534 | 0 | 1695 |
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloSaturn` | FAIL | 1079.84 | 77 | 3611 | 1 | 1696 |
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloWorld` | PASS | 17407.1 | 81 | 3692 | 1 | 1697 |
+#### Test Run: `runtime_core-image-cxl-sdk_cxlx86-64_20251228123314`            
+                                                                                
+##### Configuration                                                             
+                                                                                
+| Key | Value |                                                                 
+|-----|-------|                                                                 
+| BBLAYERS | `/yocto/yocto/poky/meta   /yocto/yocto/poky/meta-poky   /yocto/yocto/poky/meta-yocto-bsp   /yocto/yocto/poky/../meta-cxl   /yocto/yocto/poky/../meta-openembedded/meta-oe   /yocto/yocto/poky/../meta-openembedded/meta-python` |
+| DATETIME | n/a |                                                              
+| DISTRO | poky |                                                               
+| IMAGE_BASENAME | core-image-cxl-sdk |                                         
+| MACHINE | cxlx86-64 |                                                         
+| TEST_TYPE | runtime |                                                         
+                                                                                
+##### Test Results                                                              
+                                                                                
+| Test Case | Status | Duration (s) | CXL.IO EP | CXL.IO EP Total | CXL.IO RC | CXL.IO RC Total |
+|-----------|--------|--------------|-------------|-----------------|-------------|-----------------|
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloContinent` | PASS | 904.25 | 79 | 3294 | 0 | 1697 |
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloGalaxy` | FAIL | 39.89 | 82 | 3376 | 1 | 1698 |
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloMars` | PASS | 9536.41 | 77 | 3453 | 1 | 1699 |
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloMoon` | PASS | 3510.33 | 81 | 3534 | 1 | 1700 |
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloSaturn` | FAIL | 1094.32 | 77 | 3611 | 1 | 1701 |
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloWorld` | PASS | 17044.82 | 81 | 3692 | 1 | 1702 |
 
