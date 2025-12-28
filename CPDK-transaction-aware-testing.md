@@ -162,5 +162,33 @@ cat `data/runtime-results/testresults.json`
 }           
 ```
 
-### Test Runs retrived JSON file       
+### Test Runs retrived JSON file     
+
+#### Test Run: `runtime_core-image-cxl-sdk_cxlx86-64_20251227231123`               
+                                                                                
+##### Configuration                                                                
+                                                                                
+| Key | Value |                                                                 
+|-----|-------|                                                                 
+| BBLAYERS | `/yocto/yocto/poky/meta   /yocto/yocto/poky/meta-poky   /yocto/yocto/poky/meta-yocto-bsp   /yocto/yocto/poky/../meta-cxl   /yocto/yocto/poky/../meta-openembedded/meta-oe   /yocto/yocto/poky/../meta-openembedded/meta-python` |
+| DATETIME | n/a |                                                              
+| DISTRO | poky |                                                               
+| IMAGE_BASENAME | core-image-cxl-sdk |                                         
+| MACHINE | cxlx86-64 |                                                         
+| TEST_TYPE | runtime |                                                         
+                                                                                
+##### Test Results                                                                 
+                                                                                
+| Test Case | Status | Duration (s) | EP delta | EP total | RC delta | RC total | MEM delta | MEM total |
+|-----------|--------|--------------|----------|----------|----------|----------|-----------|-----------|
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloGalaxy` | [FAIL] | 40.27 | 82 | 3376 | 1 | 1693 | 87 | 5014 |
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloSaturn` | [FAIL] | 1079.84 | 77 | 3611 | 1 | 1696 | 2872 | 78837 |
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloContinent` | [PASS] | 909.77 | 79 | 3294 | 0 | 1692 | 4927 | 4927 |
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloMars` | [PASS] | 9550.56 | 77 | 3453 | 2 | 1695 | 50653 | 55667 |
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloMoon` | [PASS] | 3467.06 | 81 | 3534 | 0 | 1695 | 4923 | 63240 |
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloWorld` | [PASS] | 17407.1 | 81 | 3692 | 1 | 1697 | 2066 | 84513 |
+                                                                                
+
+
+  
                                                                                
