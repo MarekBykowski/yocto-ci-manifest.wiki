@@ -112,6 +112,8 @@ total 332036
 
 ### Expedite the results in json format
 
+Just a **sample** (do not look values) below:
+
 cat `data/runtime-results/testresults.json`
 ```
 {                                                                               
