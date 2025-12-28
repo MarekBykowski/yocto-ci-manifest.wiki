@@ -91,21 +91,21 @@ Population of the region is part of the tests, that is before a tests run a regi
 
 All the trackers I have produced so far are these:
 ```
-mbykowsx@b2b:~/test1$ ll -rt
-total 332036
--rw-rw-r-- 1 mbykowsx mbykowsx    102400 Dec 14 18:44 tracker_cfg_rc.txt
--rw-rw-r-- 1 mbykowsx mbykowsx    622592 Dec 14 18:44 tracker_cfg_ep0.txt
--rw-rw-r-- 1 mbykowsx mbykowsx         0 Dec 14 18:44 cxl_tl_ep0.txt
--rw-rw-r-- 1 mbykowsx mbykowsx     24576 Dec 14 18:48 cxl_dll_rc.txt
--rw-rw-r-- 1 mbykowsx mbykowsx     24576 Dec 14 18:48 cxl_dll_ep0.txt
--rw-rw-r-- 1 mbykowsx mbykowsx   4227072 Dec 15 16:50 tracker_dll_ep0.txt
--rw-rw-r-- 1 mbykowsx mbykowsx   1372160 Dec 15 16:50 cxl_arb_ep0.txt
--rw-rw-r-- 1 mbykowsx mbykowsx   1388544 Dec 15 16:50 cxl_arb_rc.txt
--rw-rw-r-- 1 mbykowsx mbykowsx   6717440 Dec 15 16:50 tracker_tl_ep0.txt
--rw-rw-r-- 1 mbykowsx mbykowsx 146653184 Dec 15 16:50 tracker_phy_ep0.txt
--rw-rw-r-- 1 mbykowsx mbykowsx 151752704 Dec 15 16:50 tracker_phy_rc.txt
--rw-rw-r-- 1 mbykowsx mbykowsx   4100096 Dec 15 16:50 tracker_dll_rc.txt
--rw-rw-r-- 1 mbykowsx mbykowsx   7049216 Dec 15 16:50 tracker_tl_rc.txt
+mbykowsx@b2b:~/test1$ ll -rt *.txt
+-rw-rw-r-- 1 mbykowsx mbykowsx     102400 Dec 28 10:49 tracker_cfg_rc.txt
+-rw-rw-r-- 1 mbykowsx mbykowsx     622592 Dec 28 10:49 tracker_cfg_ep0.txt
+-rw-rw-r-- 1 mbykowsx mbykowsx    3813376 Dec 28 21:29 tracker_tl_rc.txt
+-rw-rw-r-- 1 mbykowsx mbykowsx    3387392 Dec 28 21:29 tracker_tl_ep0.txt
+-rw-rw-r-- 1 mbykowsx mbykowsx    2338816 Dec 28 22:18 tracker_dll_ep0.txt
+-rw-rw-r-- 1 mbykowsx mbykowsx    2265088 Dec 28 22:21 tracker_dll_rc.txt
+-rw-rw-r-- 1 mbykowsx mbykowsx  134447104 Dec 28 22:25 cxl_tl_rc.txt
+-rw-rw-r-- 1 mbykowsx mbykowsx  128180224 Dec 28 22:25 cxl_tl_ep0.txt
+-rw-rw-r-- 1 mbykowsx mbykowsx  100593664 Dec 28 22:25 cxl_arb_rc.txt
+-rw-rw-r-- 1 mbykowsx mbykowsx  329232384 Dec 28 22:25 cxl_dll_rc.txt
+-rw-rw-r-- 1 mbykowsx mbykowsx  331792384 Dec 28 22:25 cxl_dll_ep0.txt
+-rw-rw-r-- 1 mbykowsx mbykowsx  100597760 Dec 28 22:25 cxl_arb_ep0.txt
+-rw-rw-r-- 1 mbykowsx mbykowsx 4063358976 Dec 28 22:25 tracker_phy_rc.txt
+-rw-rw-r-- 1 mbykowsx mbykowsx 3931680768 Dec 28 22:25 tracker_phy_ep0.txt
 ```
 
 ### Run all the CPDK tests
