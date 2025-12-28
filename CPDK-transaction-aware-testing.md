@@ -1,6 +1,5 @@
 I have amended the `Yocto-Ci` tests so that along running the tests it collects the tracker statistics.
 
-
 How it runs:
 
 <img width="1300" height="600" alt="image" src="https://github.com/user-attachments/assets/6f5a3d35-ea05-4194-abb1-3f1169cd1570" />
@@ -66,6 +65,27 @@ tracker_tl_ep0.txt
 ```
 
 ⚠️ Until you populate the `cxl mem region` `cxl_tl_rc.txt` won't get produced.
+
+```
+cxl create-region -d decoder0.0
+{                                                                               
+  "region":"region0",                                                           
+  "resource":6710886400,                                                        
+  "size":536870912,                                                             
+  "type":"pmem",                                                                
+  "interleave_ways":1,                                                          
+  "interleave_granularity":256,                                                 
+  "decode_state":"commit",                                                      
+  "mappings":[                                                                  
+    {                                                                           
+      "position":0,                                                             
+      "memdev":"mem0",                                                          
+      "decoder":"decoder2.0"                                                    
+    }                                                                           
+  ]                                                                             
+}                                                                               
+cxl region: cmd_create_region: created 1 region    
+```
 
 Population of the region is now the first phase in the test, that is before a tests run a region gets populated, after the run it get torn down.
 
