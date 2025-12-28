@@ -18,7 +18,6 @@ cat ~/.ssh/id_ed25519.pub | ssh >user>@10.0.2.2 \
 ```
 
 ### CPDK tests to run
-
 ```
 cd /home/root/cxl-validation-suite && ./cpdkMalloc-test-api
 cd /home/root/cxl-validation-suite && ./cpdkMalloc-test-api-fill
@@ -38,7 +37,7 @@ cd /home/root/cxl-validation-suite && ./skipList-mt-test
 cd /home/root/cxl-validation-suite && ./skipList-test
 ```
 
-Looks like just 5x of them are of interest:
+Looks like just five of them are of interest to us:
 - **cpdk_HelloWorld**
 - **cpdk_HelloContinent**
 - **cpdk_HelloHemisphere**
@@ -51,7 +50,7 @@ Looks like just 5x of them are of interest:
 [Summary description of the tests](files/Summary_For_Tests.xlsx)  
 [Tests Overview](files/CPDKUserOverviewRev1.1.pdf)
 
-### What to look for to count the transactions
+### What to look for to count the transactions?
 
 * for `CXL.MEM` grep for `>>>` and filter by `M2S_REQ` in the tracker 
 ```
@@ -65,7 +64,10 @@ tracker_tl_rc.txt
 ```
 tracker_tl_ep0.txt
 ```
-⚠️ I don't seem to have `cxl_tl_rc.txt` produced.
+
+⚠️ Until you populate the `cxl mem region` `cxl_tl_rc.txt` won't get produced.
+
+Population of the region is now the first phase in the test, that is before a tests run a region gets populated, after the run it get torn down.
 
 All the trackers I have produced so far are these:
 ```
