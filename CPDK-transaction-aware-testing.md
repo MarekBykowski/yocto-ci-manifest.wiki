@@ -208,8 +208,59 @@ These tests were run on a pristine system (tear-down -> bring-up)
 | Test Case | Status | Duration (s) | EP delta | EP total | RC delta | RC total | MEM delta | MEM total |
 |-----------|--------|--------------|----------|----------|----------|----------|-----------|-----------|
 | `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloGalaxy` | [FAIL] | 39,4 | 79 | 3294 | 0 | 1698 | 83 | 83 |
-| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloSaturn` | [FAIL] |  |  |  |  |  |  |  |
-| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloContinent` | [PASS] |  |  |  |  |  |  |  |
-| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloMars` | [PASS] |  |  |  |  |  |  |  |
-| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloMoon` | [PASS] |  |  |  |  |  |  |  |
-| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloWorld` | [PASS] |  |  |  |  |  |  |  |
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloSaturn` | [FAIL] | 39,54 | 79 | 3294 | 0 | 1698 | 83 | 83 |
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloContinent` | [PASS] | 488,04 | 74 | 3294 | 0 | 1699 | 2460 | 2460 |
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloMars` | [PASS] | 465,43 | 85 | 3391 | 0 | 1700 | 1717 | 3064 |
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloMoon` | [PASS] | 453,12 | 79 | 3294 | 0 | 1699 | 1347 | 1347 |
+| `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloWorld` | [PASS] | 8205,57 | 79 | 3294 | 0 | 1695 | 44864 | 44864 |
+
+
+Kernel oops from cpdk_HelloHemisphere
+```
+[ 1200.261456] nd_region region0: nmem0: is disabled, failing probe             
+[ 1238.449297] msr: Write to unrecognized MSR 0x1a4 by cpdk_HelloHemis (pid: 632).
+[ 1238.452729] msr: See https://git.kernel.org/pub/scm/linux/kernel/git/tip/tip.git/about for details.
+[ 1325.418670] nd_region region0: nmem0: is disabled, failing probe             
+[ 1344.076794] msr: Write to unrecognized MSR 0x1a4 by cpdk_HelloHemis (pid: 682).
+[ 1344.080752] msr: See https://git.kernel.org/pub/scm/linux/kernel/git/tip/tip.git/about for details.
+[ 1380.061947] rcu: INFO: rcu_preempt detected stalls on CPUs/tasks:            
+[ 1380.063840] rcu:     0-...0: (2894 ticks this GP) idle=145c/1/0x4000000000000000 softirq=938/940 fqs=5221
+[ 1380.066584] rcu:     (detected by 5, t=21004 jiffies, g=2425, q=4 ncpus=8)   
+[ 1380.068559] Sending NMI from CPU 5 to CPUs 0:                                
+[ 1390.070908] rcu: rcu_preempt kthread timer wakeup didn't happen for 10010 jiffies! g2425 f0x0 RCU_GP_WAIT_FQS(5) ->state=0x402
+[ 1390.071600] rcu:     Possible timer handling issue on cpu=5 timer-softirq=4077
+[ 1390.072038] rcu: rcu_preempt kthread starved for 10013 jiffies! g2425 f0x0 RCU_GP_WAIT_FQS(5) ->state=0x402 ->cpu=5
+[ 1390.072667] rcu:     Unless rcu_preempt kthread gets sufficient CPU time, OOM is now expected behavior.
+[ 1390.073212] rcu: RCU grace-period kthread stack dump:                        
+[ 1390.073527] task:rcu_preempt     state:I stack:14856 pid:16    ppid:2      flags:0x00004000
+[ 1390.074050] Call Trace:                                                      
+[ 1390.074213]  <TASK>                                                          
+[ 1390.074355]  __schedule+0x2e8/0x810                                          
+[ 1390.074608]  ? _raw_spin_unlock_irqrestore+0x1b/0x40                         
+[ 1390.074938]  ? __pfx_rcu_gp_kthread+0x10/0x10                                
+[ 1390.075235]  schedule+0x5a/0xb0                                              
+[ 1390.075437]  schedule_timeout+0x87/0x150                                     
+[ 1390.075693]  ? __pfx_process_timeout+0x10/0x10                               
+[ 1390.075978]  rcu_gp_fqs_loop+0x114/0x590                                     
+[ 1390.076224]  rcu_gp_kthread+0x178/0x200                                      
+[ 1390.076466]  kthread+0xf3/0x120                                              
+[ 1390.076686]  ? __pfx_kthread+0x10/0x10                                       
+[ 1390.076923]  ret_from_fork+0x30/0x50                                         
+[ 1390.077156]  ? __pfx_kthread+0x10/0x10                                       
+[ 1390.077396]  ret_from_fork_asm+0x1b/0x30                                     
+[ 1390.077659]  </TASK>                                                         
+[ 1390.077806] rcu: Stack dump where RCU GP kthread last ran:                   
+[ 1390.078148] CPU: 5 PID: 0 Comm: swapper/5 Tainted: G S                 6.6.0-yocto-standard-yocto-standard #1
+[ 1390.078749] Hardware name: QEMU Standard PC (Q35 + ICH9, 2009), BIOS 0.0.0 02/06/2015
+[ 1390.079230] RIP: 0010:default_idle+0xb/0x20                                  
+[ 1390.079495] Code: 00 4d 29 c8 4c 01 c7 4c 29 c2 e9 6e ff ff ff 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 eb 07 0f 00 2d 37 db 32 00 fb f4 <fa> c3 cc cc cc cc 66 66 2e 0f 1f 84 00 00 00 00 00 0f 1f 40 00 90
+[ 1390.080638] RSP: 0018:ffffc900000cbee8 EFLAGS: 00000212                      
+[ 1390.080968] RAX: 0000000000000005 RBX: 0000000000000005 RCX: 0000000000000001
+[ 1390.081404] RDX: 0000000000000001 RSI: ffffffff9fece6ed RDI: 00000000000eeeec
+[ 1390.081846] RBP: ffff888100934ec0 R08: ffff88817bd5e220 R09: 0000000000000000
+[ 1390.082282] R10: 0000000000000000 R11: 0000000000000001 R12: 0000000000000000
+[ 1390.082730] R13: 0000000000000000 R14: ffff888100934ec0 R15: 0000000000000000
+[ 1390.083169] FS:  0000000000000000(0000) GS:ffff88817bd40000(0000) knlGS:0000000000000000
+[ 1390.083667] CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033                
+
+```
