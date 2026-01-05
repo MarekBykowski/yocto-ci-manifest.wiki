@@ -203,7 +203,7 @@ cat `data/runtime-results/testresults.json`
 
 ##### Test Results                                                                 
                    
-Each test ran after bringing up B2B. Before each test the system was torn down.
+Before each test the system was torn down and brought up.
                                                              
 | Test Case | Status | Duration (s) | EP delta | EP total | RC delta | RC total | MEM delta | MEM total |
 |-----------|--------|--------------|----------|----------|----------|----------|-----------|-----------|
