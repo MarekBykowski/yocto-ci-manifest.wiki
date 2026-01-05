@@ -203,7 +203,7 @@ cat `data/runtime-results/testresults.json`
 
 ##### Test Results                                                                 
                    
-These tests were run on a pristine system (tear-down -> bring-up)
+These tests were run on a pristine system (right after the system bring-up)
                                                              
 | Test Case | Status | Duration (s) | EP delta | EP total | RC delta | RC total | MEM delta | MEM total |
 |-----------|--------|--------------|----------|----------|----------|----------|-----------|-----------|
