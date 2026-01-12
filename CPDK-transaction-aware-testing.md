@@ -299,3 +299,20 @@ All tests:
 - Automatically use **CXL memory if present**
 - Run consistently across **simulation, emulation, and real hardware**
 - Separate **data objects** (memory under test) from synchronization objects
+
+#### Summary of Individual Tests
+
+##### cpdk_HelloWorld
+
+**Purpose**: Baseline system-level validation
+
+- Uses all available hardware cores
+- Runs multiple data algorithms in parallel
+- Validates:
+  - Independent memory access
+  - Shared static access
+  - Shared dynamic (atomic) access
+- Serves as the primary smoke test for CXL platforms
+
+Confirms that the platform, runtime, and **CXL memory function correctly under mixed workloads**.
+
