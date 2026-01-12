@@ -385,20 +385,6 @@ Purpose: Full CXL memory coverage test
 
 ℹ️ Final validation test ensuring the entire CXL memory space behaves correctly under heavy, realistic workloads.
 
-#### Stress level of CPDK parameters
-
-##### Memory footprint/Cache pressure stress
-
-|Test|Threads|Stress Level|What Is Being Stressed|
-|--|--|--|--|
-|HelloContinent|1|Very Low|Basic correctness|
-|HelloHemisphere|1|Low|Addressing & integrity|
-|HelloWorld|All cores|High|Mixed real-world workload|
-|HelloMoon|All cores|High|Sustained concurrency|
-|HelloMars|All cores|Very High|Object scalability|
-|HelloSaturn|All cores|Extreme|Atomic & sync contention|
-|HelloGalaxy|All cores|Maximum|Entire CXL system|
-
 #### Test Algorithms — What They Validate
 
 |Algorithm|What It Validates|
