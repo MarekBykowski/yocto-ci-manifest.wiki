@@ -314,7 +314,7 @@ Purpose: Baseline system-level validation
   - Shared dynamic (atomic) access
 - Serves as the primary smoke test for CXL platforms
 
--> Confirms that the platform, runtime, and **CXL memory function correctly under mixed workloads**.
+ℹ️ Confirms that the platform, runtime, and **CXL memory function correctly under mixed workloads**.
 
 #### cpdk_HelloContinent
 
@@ -375,12 +375,12 @@ Purpose: Full CXL memory coverage test
 
 ℹ️ Final validation test ensuring the entire CXL memory space behaves correctly under heavy, realistic workloads.
 
+#### Test Algorithms — What They Validate
 
-
-Algorithm | What It Validates
--- | --
-Base Independent | Correct handling of partial-word (8–64 bit) memory operations
-Base Independent 64 | Full cache-line access correctness
-Simple Hash Independent | Data integrity across addresses, threads, and iterations
-Simple Hash Static | Correct shared cache-line access using atomic operations
-Simple Dynamic | Fully synchronized, atomic, multi-thread memory updates
+|Algorithm|What It Validates|
+|--|--|
+|Base Independent|Correct handling of partial-word (8–64 bit) memory operations|
+|Base Independent 64|Full cache-line access correctness|
+|Simple Hash Independent|Data integrity across addresses, threads, and iterations|
+|Simple Hash Static|Correct shared cache-line access using atomic operations|
+|Simple Dynamic|Fully synchronized, atomic, multi-thread memory updates|
