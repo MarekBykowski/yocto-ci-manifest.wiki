@@ -374,3 +374,13 @@ Purpose: Full CXL memory coverage test
 - Runs multiple algorithms concurrently
 
 ℹ️ Final validation test ensuring the entire CXL memory space behaves correctly under heavy, realistic workloads.
+
+
+
+Algorithm | What It Validates
+-- | --
+Base Independent | Correct handling of partial-word (8–64 bit) memory operations
+Base Independent 64 | Full cache-line access correctness
+Simple Hash Independent | Data integrity across addresses, threads, and iterations
+Simple Hash Static | Correct shared cache-line access using atomic operations
+Simple Dynamic | Fully synchronized, atomic, multi-thread memory updates
