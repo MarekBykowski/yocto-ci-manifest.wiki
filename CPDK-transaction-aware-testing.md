@@ -382,18 +382,14 @@ Purpose: Full CXL memory coverage test
 ##### Memory footprint/Cache pressure stress
 
 |Test|Threads|Stress Level|What Is Being Stressed|
--- | -- | -- | --
-HelloContinent | 1 | Very Low | Basic correctness
-HelloHemisphere | 1 | Low | Addressing & integrity
-HelloWorld | All cores | High | Mixed real-world workload
-HelloMoon | All cores | High | Sustained concurrency
-HelloMars | All cores | Very High | Object scalability
-HelloSaturn | All cores | Extreme | Atomic & sync contention
-HelloGalaxy | All cores | Maximum | Entire CXL system
-
-<!--EndFragment-->
-</body>
-</html>
+|--|--|--|--|
+|HelloContinent|1|Very Low|Basic correctness|
+|HelloHemisphere|1|Low|Addressing & integrity|
+|HelloWorld|All cores|High|Mixed real-world workload|
+|HelloMoon|All cores|High|Sustained concurrency|
+|HelloMars|All cores|Very High|Object scalability|
+|HelloSaturn|All cores|Extreme|Atomic & sync contention|
+|HelloGalaxy|All cores|Maximum|Entire CXL system|
 
 #### Test Algorithms — What They Validate
 
@@ -404,3 +400,5 @@ HelloGalaxy | All cores | Maximum | Entire CXL system
 |Simple Hash Independent|Data integrity across addresses, threads, and iterations|
 |Simple Hash Static|Correct shared cache-line access using atomic operations|
 |Simple Dynamic|Fully synchronized, atomic, multi-thread memory updates|
+
+
