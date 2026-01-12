@@ -304,7 +304,7 @@ All tests:
 
 ##### cpdk_HelloWorld
 
-**Purpose**: Baseline system-level validation
+Purpose: Baseline system-level validation
 
 - Uses all available hardware cores
 - Runs multiple data algorithms in parallel
@@ -314,5 +314,43 @@ All tests:
   - Shared dynamic (atomic) access
 - Serves as the primary smoke test for CXL platforms
 
-Confirms that the platform, runtime, and **CXL memory function correctly under mixed workloads**.
+-> Confirms that the platform, runtime, and **CXL memory function correctly under mixed workloads**.
 
+##### cpdk_HelloContinent
+
+Purpose: Minimal correctness sanity check
+
+- Single thread, single object
+- Small memory footprint
+- Uses simple independent access patterns
+
+ℹ️ Fast validation test for early bring-up and debugging.
+
+##### cpdk_HelloHemisphere
+
+Purpose: Partial sharing and interaction validation
+
+- Single thread operating on multiple objects
+- Mixes independent and hash-based patterns
+
+ℹ️ Validates correct addressing and data integrity across multiple objects.
+
+##### cpdk_HelloMoon
+
+Purpose: Moderate concurrency stress
+
+- Uses all hardware cores
+- Medium object size
+- Multiple independent and shared algorithms
+
+ℹ️ Balances correctness and performance validation under realistic load.
+
+##### cpdk_HelloMars
+
+Purpose: High object-count scalability test
+
+- Uses all hardware cores
+- Hundreds of objects
+- Focused on independent access patterns
+
+ℹ️ Validates CXL behavior when managing large numbers of memory regions.
