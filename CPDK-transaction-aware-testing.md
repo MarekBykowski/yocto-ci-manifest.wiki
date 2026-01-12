@@ -262,5 +262,22 @@ Kernel oops from cpdk_HelloHemisphere
 [ 1390.082730] R13: 0000000000000000 R14: ffff888100934ec0 R15: 0000000000000000
 [ 1390.083169] FS:  0000000000000000(0000) GS:ffff88817bd40000(0000) knlGS:0000000000000000
 [ 1390.083667] CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033                
-
 ```
+
+### What CPDK tests address
+
+#### Executive Overview
+
+As systems adopt CXL-based memory devices, validating that these devices work correctly and perform as expected has become increasingly difficult. While modern simulation and emulation tools allow engineers to run large amounts of software before silicon is available, standard operating systems unintentionally hide CXL behavior, making tests misleading.
+
+In practice, most software activity never reaches the CXL device at all. This creates a serious risk: **systems may appear correct in testing but fail to perform or behave correctly in real deployments**.
+
+#### The CPDK Solution
+
+CPDK provides a practical and scalable way to test CXL devices under realistic system conditions, both before and after hardware is available.
+It enables software to:
+- Consistently and predictably exercise CXL memory
+- Generate realistic system traffic
+- Produce repeatable and measurable results
+
+Importantly, CPDK works without changing the operating system or application software, allowing existing workloads to be reused for validation.
