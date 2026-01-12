@@ -282,6 +282,8 @@ It enables software to:
 
 Importantly, CPDK works without changing the operating system or application software, allowing existing workloads to be reused for validation.
 
+**Each CPDK “Hello” test stresses a different system dimension; together they progress from basic correctness to full-system, worst-case CXL stress across memory, cache, fabric, and synchronization**
+
 ## CPDK Test Suite — Executive Summary
 
 ### Purpose of the CPDK “Hello*” Tests
@@ -374,6 +376,22 @@ Purpose: Full CXL memory coverage test
 - Runs multiple algorithms concurrently
 
 ℹ️ Final validation test ensuring the entire CXL memory space behaves correctly under heavy, realistic workloads.
+
+#### Stres level of CPDK parameters
+
+|Test|Threads|Stress Level|What Is Being Stressed|
+-- | -- | -- | --
+HelloContinent | 1 | Very Low | Basic correctness
+HelloHemisphere | 1 | Low | Addressing & integrity
+HelloWorld | All cores | High | Mixed real-world workload
+HelloMoon | All cores | High | Sustained concurrency
+HelloMars | All cores | Very High | Object scalability
+HelloSaturn | All cores | Extreme | Atomic & sync contention
+HelloGalaxy | All cores | Maximum | Entire CXL system
+
+<!--EndFragment-->
+</body>
+</html>
 
 #### Test Algorithms — What They Validate
 
