@@ -297,6 +297,14 @@ Together, they validate:
 - Atomic operations
 - Scalability across large CXL memory capacities
 
+Through:
+- Memory Footprint Stress (How much CXL memory space is exercised simultaneously)
+- Cache Pressure Stress (How aggressively caches are defeated to force memory traffic to CXL)
+- Atomic & Synchronization Stress (Pressure on atomic operations, coherency, and ordering)
+- Address Space Coverage Stress (How broadly the physical address space is exercised)
+- CXL Fabric / Interconnect Stress (Load on CXL links, routing, ordering, and arbitration)
+- Failure Exposure Potential (Likelihood of showing up the bugs)
+
 All tests:
 - Automatically use **CXL memory if present**
 - Run consistently across **simulation, emulation, and real hardware**
