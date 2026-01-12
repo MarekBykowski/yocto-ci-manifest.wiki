@@ -274,7 +274,7 @@ In practice, most software activity never reaches the CXL device at all. This cr
 
 #### The CPDK Solution
 
-CPDK provides a practical and scalable way to test CXL devices under realistic system conditions, both before and after hardware is available.
+CPDK provides a **practical and scalable way to test CXL devices under realistic system conditions**, both before and after hardware is available.
 It enables software to:
 - Consistently and predictably exercise CXL memory
 - Generate realistic system traffic
