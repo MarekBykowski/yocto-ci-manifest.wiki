@@ -1,4 +1,4 @@
-# CPDK Test Stress Summary (Consolidated)
+## CPDK Test Stress Summary
 
 | Test | Thread Stress | Memory Footprint Stress | Cache Pressure Stress | Atomic / Sync Stress | Address Coverage Stress | CXL Fabric Stress | Failure Exposure |
 |------|---------------|-------------------------|-----------------------|----------------------|-------------------------|------------------|------------------|
@@ -10,7 +10,7 @@
 | HelloSaturn | Extreme | Extreme | Extreme | Extreme | High | Extreme | Extreme |
 | HelloGalaxy | Maximum | Maximum | Maximum | Maximum | Maximum | Maximum | Maximum |
 
-## Stress Level Legend
+Stress Level Legend
 - **None** – No meaningful stress
 - **Very Low** – Sanity / bring-up level
 - **Low** – Light validation
