@@ -377,7 +377,9 @@ Purpose: Full CXL memory coverage test
 
 ℹ️ Final validation test ensuring the entire CXL memory space behaves correctly under heavy, realistic workloads.
 
-#### Stres level of CPDK parameters
+#### Stress level of CPDK parameters
+
+##### Memory footprint/Cache pressure stress
 
 |Test|Threads|Stress Level|What Is Being Stressed|
 -- | -- | -- | --
