@@ -8,7 +8,7 @@ How it runs:
 
 **TODO:** Check what version I'm running. I created `2023_1215` directory on the `b2b` container but I probably run `2024.3_1` version...? 
 
-### Copy ssh public key from Guest to Host so that Guest can pull the trackers
+## Copy ssh public key from Guest to Host so that Guest can pull the trackers
 
 ```
 # Put your <user> below
@@ -16,7 +16,7 @@ cat ~/.ssh/id_ed25519.pub | ssh >user>@10.0.2.2 \
   "mkdir -p ~/.ssh && chmod 700 ~/.ssh && cat >> ~/.ssh/authorized_keys && chmod 600 ~/.ssh/authorized_keys"
 ```
 
-### CPDK tests to run
+## CPDK tests to run
 ```
 cd /home/root/cxl-validation-suite && ./cpdkMalloc-test-api
 cd /home/root/cxl-validation-suite && ./cpdkMalloc-test-api-fill
@@ -49,7 +49,7 @@ Looks like just five of them are of interest to us:
 [Summary description of the tests](files/Summary_For_Tests.xlsx)  
 [Tests Overview](files/CPDKUserOverviewRev1.1.pdf)
 
-### What to look for to count the transactions?
+## What to look for to count the transactions?
 
 * for `CXL.MEM` grep for `>>>` and filter by `M2S_REQ` in the tracker 
 ```
@@ -108,9 +108,9 @@ mbykowsx@b2b:~/test1$ ll -rt *.txt
 -rw-rw-r-- 1 mbykowsx mbykowsx 3931680768 Dec 28 22:25 tracker_phy_ep0.txt
 ```
 
-### Run all the CPDK tests
+## Run all the CPDK tests
 
-### Expedite the results in json format
+## Expedite the results in json format
 
 Just a **sample** (do not look values) below:
 
@@ -164,11 +164,11 @@ cat `data/runtime-results/testresults.json`
 }           
 ```
 
-### Test Runs retrived JSON file     
+## Test Runs retrived JSON file     
 
-#### Test Run: `runtime_core-image-cxl-sdk_cxlx86-64_20251227231123`               
+### Test Run: `runtime_core-image-cxl-sdk_cxlx86-64_20251227231123`               
                                                                                 
-##### Configuration                                                                
+#### Configuration                                                                
                                                                                 
 | Key | Value |                                                                 
 |-----|-------|                                                                 
@@ -179,7 +179,7 @@ cat `data/runtime-results/testresults.json`
 | MACHINE | cxlx86-64 |                                                         
 | TEST_TYPE | runtime |                                                         
                                                                                 
-##### Test Results                                                                 
+#### Test Results                                                                 
                                                                                 
 | Test Case | Status | Duration (s) | EP delta | EP total | RC delta | RC total | MEM delta | MEM total |
 |-----------|--------|--------------|----------|----------|----------|----------|-----------|-----------|
@@ -190,7 +190,7 @@ cat `data/runtime-results/testresults.json`
 | `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloMoon` | [PASS] | 3467.06 | 81 | 3534 | 0 | 1695 | 4923 | 63240 |
 | `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloWorld` | [PASS] | 17407.1 | 81 | 3692 | 1 | 1697 | 2066 | 84513 |
                                                                                 
-##### Test Results                                                                 
+#### Test Results                                                                 
                                                                                 
 | Test Case | Status | Duration (s) | EP delta | EP total | RC delta | RC total | MEM delta | MEM total |
 |-----------|--------|--------------|----------|----------|----------|----------|-----------|-----------|
@@ -201,7 +201,7 @@ cat `data/runtime-results/testresults.json`
 | `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloMoon` | [PASS] | 3510.33 | 81 | 3534 | 1 | 1700 | 3637 | 60767 |
 | `transaction_aware_cpdk_hello.CPDKTestsTransactionAware.test_cpdk_HelloWorld` | [PASS] | 17044.82 | 81 | 3692 | 1 | 1702 | 2075 | 85127 |
 
-##### Test Results                                                                 
+#### Test Results                                                                 
                    
 These tests were run on a pristine system (right after the system bring-up)
                                                              
@@ -264,15 +264,15 @@ Kernel oops from cpdk_HelloHemisphere
 [ 1390.083667] CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033                
 ```
 
-### What CPDK tests address
+## What CPDK tests address
 
-#### Executive Overview
+### Executive Overview
 
 As systems adopt CXL-based memory devices, validating that these devices work correctly and perform as expected has become increasingly difficult. While modern simulation and emulation tools allow engineers to run large amounts of software before silicon is available, standard operating systems unintentionally hide CXL behavior, making tests misleading.
 
 In practice, most software activity never reaches the CXL device at all. This creates a serious risk: **systems may appear correct in testing but fail to perform or behave correctly in real deployments**.
 
-#### The CPDK Solution
+### The CPDK Solution
 
 CPDK provides a **practical and scalable way to test CXL devices under realistic system conditions**, both before and after hardware is available.
 It enables software to:
@@ -282,9 +282,9 @@ It enables software to:
 
 Importantly, CPDK works without changing the operating system or application software, allowing existing workloads to be reused for validation.
 
-### CPDK Test Suite — Executive Summary
+## CPDK Test Suite — Executive Summary
 
-#### Purpose of the CPDK “Hello*” Tests
+### Purpose of the CPDK “Hello*” Tests
 
 The `cpdk_Hello*` tests form a **validation suite** designed to incrementally **stress CXL memory correctness, concurrency, and performance**.
 
@@ -300,9 +300,9 @@ All tests:
 - Run consistently across **simulation, emulation, and real hardware**
 - Separate **data objects** (memory under test) from synchronization objects
 
-#### Summary of Individual Tests
+### Summary of Individual Tests
 
-##### cpdk_HelloWorld
+#### cpdk_HelloWorld
 
 Purpose: Baseline system-level validation
 
@@ -316,7 +316,7 @@ Purpose: Baseline system-level validation
 
 -> Confirms that the platform, runtime, and **CXL memory function correctly under mixed workloads**.
 
-##### cpdk_HelloContinent
+#### cpdk_HelloContinent
 
 Purpose: Minimal correctness sanity check
 
@@ -326,7 +326,7 @@ Purpose: Minimal correctness sanity check
 
 ℹ️ Fast validation test for early bring-up and debugging.
 
-##### cpdk_HelloHemisphere
+#### cpdk_HelloHemisphere
 
 Purpose: Partial sharing and interaction validation
 
@@ -335,7 +335,7 @@ Purpose: Partial sharing and interaction validation
 
 ℹ️ Validates correct addressing and data integrity across multiple objects.
 
-##### cpdk_HelloMoon
+#### cpdk_HelloMoon
 
 Purpose: Moderate concurrency stress
 
@@ -345,7 +345,7 @@ Purpose: Moderate concurrency stress
 
 ℹ️ Balances correctness and performance validation under realistic load.
 
-##### cpdk_HelloMars
+#### cpdk_HelloMars
 
 Purpose: High object-count scalability test
 
@@ -354,3 +354,23 @@ Purpose: High object-count scalability test
 - Focused on independent access patterns
 
 ℹ️ Validates CXL behavior when managing large numbers of memory regions.
+
+#### cpdk_HelloSaturn
+
+Purpose: Large-scale memory and cache stress
+
+- Uses all hardware cores
+- Very large object count
+- Emphasizes dynamic shared access
+
+ℹ️ Stresses atomic operations, synchronization, and cache behavior at scale.
+
+#### cpdk_HelloGalaxy
+
+Purpose: Full CXL memory coverage test
+
+- Automatically scales to all detected CXL memory
+- Uses all hardware cores
+- Runs multiple algorithms concurrently
+
+ℹ️ Final validation test ensuring the entire CXL memory space behaves correctly under heavy, realistic workloads.
