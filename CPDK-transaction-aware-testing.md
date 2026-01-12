@@ -281,3 +281,21 @@ It enables software to:
 - Produce repeatable and measurable results
 
 Importantly, CPDK works without changing the operating system or application software, allowing existing workloads to be reused for validation.
+
+### CPDK Test Suite — Executive Summary
+
+#### Purpose of the CPDK “Hello*” Tests
+
+The `cpdk_Hello*` tests form a **validation suite** designed to incrementally **stress CXL memory correctness, concurrency, and performance**.
+
+Together, they validate:
+- Basic memory correctness
+- Cache-line and partial-word behavior
+- Multi-threaded access patterns
+- Atomic operations
+- Scalability across large CXL memory capacities
+
+All tests:
+- Automatically use **CXL memory if present**
+- Run consistently across **simulation, emulation, and real hardware**
+- Separate **data objects** (memory under test) from synchronization objects
